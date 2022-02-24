@@ -1,4 +1,4 @@
-# cpPS2man
+# cPS2m
 
 Driven by the RetroNAS project, we will be looking into if a web based PS2 on device manager can be created
 
