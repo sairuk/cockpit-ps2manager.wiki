@@ -1,7 +1,7 @@
 # Ideas
-Nothing is to be considered a commitment
+Nothing is to be considered a committment
 
-* Provide on device management in conjuction with 
+* Provide on device management in conjunction with 
     * OpenPS2Loader
         * [pfsfuse](https://github.com/ps2homebrew/pfsshell)
         * network block device (nbd)
