@@ -3,7 +3,7 @@ Nothing is to be considered a commitment
 
 * Provide on device management in conjuction with 
     * OpenPS2Loader
-        * [psffuse](https://github.com/ps2homebrew/pfsshell)
+        * [pfsfuse](https://github.com/ps2homebrew/pfsshell)
         * network block device (nbd)
     * (x)LauncheElf
         * curlftpfs
